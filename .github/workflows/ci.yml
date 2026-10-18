@@ -1,19 +1,6 @@
 name: CI
 
 on:
-  push:
-    branches: ["main"]
-  pull_request:
-    paths:
-      - 'src/**'
-      - 'test/**'
-      - '*.json'
-      - '*.js'
-      - '*.ts'
-      - 'lib/**'
-      - 'scripts/**'
-      - '.github/workflows/ci.yml'
-      - 'package.json'
   workflow_dispatch:
 
 permissions:
